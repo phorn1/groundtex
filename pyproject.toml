@@ -1,0 +1,43 @@
+[project]
+name = "groundtex"
+version = "0.1.0"
+description = "Extract structured ground truth from tagged-PDF arXiv papers"
+license = "MIT"
+requires-python = ">=3.11"
+dependencies = [
+    "playa-pdf>=1.1.0",
+    "pylatexenc>=3.0b2",
+]
+
+[project.scripts]
+groundtex = "groundtex.__main__:main"
+
+[build-system]
+requires = ["uv_build>=0.12.9,<0.14"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+module-root = ""
+
+[dependency-groups]
+# groundtex dataset: the arXiv snapshot on Hugging Face.
+dataset = [
+    "huggingface-hub>=2.2.0",
+    "pyarrow>=26.0.0",
+]
+dev = [
+    "mypy>=2.1.0",
+    "ruff>=0.15.20",
+    {include-group = "dataset"},
+]
+
+[tool.mypy]
+files = ["groundtex"]
+check_untyped_defs = true
+
+[[tool.mypy.overrides]]
+module = "pylatexenc.*"
+ignore_missing_imports = true
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I", "UP"]

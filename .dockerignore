@@ -1,0 +1,7 @@
+# Only send application code and dependency definitions to the build.
+*
+!Dockerfile
+!.dockerignore
+!groundtex/*.py
+!pyproject.toml
+!uv.lock
