@@ -1,5 +1,6 @@
 # GroundTeX
 
+[Paper](https://arxiv.org/abs/2612.07483) |
 [Dataset](https://huggingface.co/datasets/piushorn/groundtex) |
 [Benchmark](https://github.com/phorn1/groundtex-bench)
 
@@ -171,7 +172,11 @@ their own licenses, recorded in each paper's metadata.
 @misc{horn2026groundtex,
     title = {GroundTeX: From Tagged PDF Compilation to Faithful Training Data for Document Parsing},
     author = {Horn, Pius and Keuper, Janis},
-    year = {2026}
+    year = {2026},
+    eprint = {2612.07483},
+    archivePrefix = {arXiv},
+    primaryClass = {cs.CV},
+    url = {https://arxiv.org/abs/2612.07483}
 }
 ```
 
