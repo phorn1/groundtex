@@ -77,6 +77,9 @@ reference and the caption label are there, the author macro `\R` is
 expanded, and the `\label`s are gone. Spans carry bounding boxes too (the
 shaded areas in the figure); they are left out here.
 
+A figure or TikZ drawing becomes a `picture` block with a bounding box and
+no content.
+
 [docs/format.md](docs/format.md) specifies the format. The comparison with
 the other pipelines, GroundTeX-Bench, is in
 [groundtex-bench](https://github.com/phorn1/groundtex-bench).

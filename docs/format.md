@@ -43,6 +43,8 @@ signs, table rules, TikZ paths and line-break hyphens.
 | `table`          | `latex`, `html`       | a tabular                                        |
 | `picture`        | —                     | a graphic or a `tikzpicture`                     |
 
+- `picture` has no content field: a figure or TikZ drawing is annotated with
+  its `bbox` only.
 - `level` is the sectioning command's name: `section`, `subsection`,
   `subsubsection`, `paragraph` or `subparagraph`.
 - `title` is the document title only. Templates that do not tag
