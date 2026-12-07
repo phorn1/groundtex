@@ -156,13 +156,14 @@ bold, italic, sub- and superscripts are marked inline.
 
 The dataset is on Hugging Face:
 [piushorn/groundtex](https://huggingface.co/datasets/piushorn/groundtex).
+It holds 71,158 arXiv papers with 1.2 million annotated pages. Each paper
+comes as a tagged PDF with its annotations.
 
-It comes from a fixed stream of arXiv papers: every paper from
-April 2007 to July 2026 under CC BY, CC BY-SA, CC0 or a public-domain
-dedication, taken from one pinned snapshot of arXiv. `groundtex dataset`
-converts this stream on one or several machines, each paper in a container
-of its own, and exports the succeeded papers as WebDataset shards.
-[docs/dataset.md](docs/dataset.md) describes the build.
+The papers are the ones GroundTeX converts successfully among the arXiv
+papers from April 2007 to July 2026 under CC BY, CC BY-SA, CC0 or a
+public-domain dedication. `groundtex dataset` builds the dataset from a
+pinned snapshot of arXiv. [docs/dataset.md](docs/dataset.md) describes the
+build.
 
 ## License
 
